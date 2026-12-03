@@ -61,6 +61,12 @@ More work is private — automation, infrastructure, and internal tooling. I'm h
 - No silent failures: logs, retries, explicit errors
 - Ask before building the wrong thing
 
+## Why work with me
+
+- I read the codebase before writing code
+- I ship small PRs that are easy to review
+- I document how to run and test the change
+
 ## What I'm looking for
 
 - Paid open-source bounties in Python, automation, infra, or developer tooling
