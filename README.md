@@ -39,8 +39,12 @@ Multi-arch Docker images for a Grass node with auto-updates. Reproducible deploy
 ### [bounty-lab](https://github.com/fcknjudas/bounty-lab)
 A scanner for fresh, low-competition paid open-source issues across GitHub, Superteam Earn, and Gibwork. Daily Markdown digests, scoring, and noise filtering.
 
-### [fileshare_linux](https://github.com/fcknjudas/fileshare_linux)
-A small Linux file-sharing utility for quick transfers without a heavyweight stack.
+More work is private — automation, infrastructure, and internal tooling. I'm happy to walk through relevant pieces.
+
+## Currently building
+
+- **bounty-lab** — a radar for fresh, paid open-source work
+- Small crypto and automation experiments on a Linux VPS
 
 ## Stack
 
