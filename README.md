@@ -25,7 +25,7 @@ I like problems with a clear input and a clear output — scrapers, bots, proxie
 | Area | Examples |
 |---|---|
 | **Python automation** | scrapers, parsers, CLI tools, scheduled jobs, API clients |
-| **Linux & VPS** | systemd, cron, logs, permissions, networking, deployment |
+| **Linux & VPS** | systemd, cron, monitoring, logs, permissions, networking, deployment |
 | **Docker** | images, Compose stacks, multi-arch builds, reproducible environments |
 | **Network tooling** | SOCKS5/HTTP proxies, TURN relays, TCP/UDP debugging |
 | **Telegram bots** | commands, notifications, workflows, third-party APIs |
@@ -33,8 +33,8 @@ I like problems with a clear input and a clear output — scrapers, bots, proxie
 
 ## Selected work
 
-### [get-grass](https://github.com/fcknjudas/get-grass)
-Multi-arch Docker images for a Grass node with auto-updates. Reproducible deployment without manual rebuilds.
+### [vps-watchdog](https://github.com/fcknjudas/vps-watchdog)
+Lightweight Linux health checks with Telegram alerts: disk, memory, load per CPU, and systemd services. Stdlib-only Python, JSON config, cooldown and recovery messages, unit tests.
 
 ### [bounty-lab](https://github.com/fcknjudas/bounty-lab)
 A scanner for fresh, low-competition paid open-source issues across GitHub, Superteam Earn, and Gibwork. Daily Markdown digests, scoring, and noise filtering.
@@ -43,6 +43,7 @@ More work is private — automation, infrastructure, and internal tooling. I'm h
 
 ## Currently building
 
+- **vps-watchdog** — monitoring that fits on a small VPS
 - **bounty-lab** — a radar for fresh, paid open-source work
 - Small crypto and automation experiments on a Linux VPS
 
